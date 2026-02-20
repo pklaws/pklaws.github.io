@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pramod Sahoo | Analytics & Product Leader</title>
+  <meta name="description" content="Portfolio of Pramod Sahoo — Analytics, Revenue Ops, and Product-minded leader. SQL • Python • Snowflake • Tableau." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Pramod Sahoo | Analytics & Product Leader" />
+  <meta property="og:description" content="SQL • Python • Snowflake • Tableau | Revenue Ops, CX, and platform adoption." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          boxShadow: {
+            soft: '0 12px 40px rgba(0,0,0,0.08)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root { color-scheme: light; }
+    .glass { background: rgba(255,255,255,0.75); backdrop-filter: blur(10px); }
+    .ring-soft { box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.08) inset; }
+    .grad {
+      background:
+        radial-gradient(1200px 500px at 10% 0%, rgba(99, 102, 241, 0.22), transparent 60%),
+        radial-gradient(900px 500px at 90% 10%, rgba(16, 185, 129, 0.18), transparent 55%),
+        radial-gradient(800px 500px at 50% 100%, rgba(245, 158, 11, 0.14), transparent 60%);
+    }
+    .skip { position:absolute; left:-9999px; }
+    .skip:focus { left:16px; top:16px; z-index:50; background:#fff; padding:10px 12px; border-radius:12px; }
+  </style>
+</head>
+
+<body class="font-sans text-slate-900 bg-slate-50">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Top gradient backdrop -->
+  <div class="grad">
+    <!-- Navbar -->
+    <header class="sticky top-0 z-40">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-3">
+        <nav class="glass ring-soft rounded-2xl shadow-soft px-4 sm:px-6 py-3 flex items-center justify-between">
+          <a href="#" class="flex items-center gap-3">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-900 text-white font-semibold">PS</span>
+            <div class="leading-tight">
+              <div class="font-semibold">Pramod Sahoo</div>
+              <div class="text-xs text-slate-600">Analytics • Product • Revenue Ops</div>
+            </div>
+          </a>
+
+          <div class="hidden md:flex items-center gap-6 text-sm text-slate-700">
+            <a class="hover:text-slate-900" href="#about">About</a>
+            <a class="hover:text-slate-900" href="#impact">Impact</a>
+            <a class="hover:text-slate-900" href="#projects">Projects</a>
+            <a class="hover:text-slate-900" href="#skills">Skills</a>
+            <a class="hover:text-slate-900" href="#contact">Contact</a>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <a id="resumeLink" href="#" class="hidden sm:inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold bg-white ring-soft hover:bg-slate-50">Download Resume</a>
+            <button id="menuBtn" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl bg-white ring-soft" aria-label="Open menu">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="hidden md:hidden mt-3 glass ring-soft rounded-2xl shadow-soft p-4">
+          <div class="grid gap-3 text-sm text-slate-700">
+            <a class="hover:text-slate-900" href="#about">About</a>
+            <a class="hover:text-slate-900" href="#impact">Impact</a>
+            <a class="hover:text-slate-900" href="#projects">Projects</a>
+            <a class="hover:text-slate-900" href="#skills">Skills</a>
+            <a class="hover:text-slate-900" href="#contact">Contact</a>
+            <a class="sm:hidden inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold bg-white ring-soft hover:bg-slate-50" href="#">Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <!-- Hero -->
+      <section class="pt-14 sm:pt-18 pb-10">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7">
+            <p class="inline-flex items-center gap-2 text-xs font-semibold tracking-wide uppercase text-slate-700 bg-white/70 ring-soft rounded-full px-3 py-1">
+              <span class="inline-block h-2 w-2 rounded-full bg-emerald-500"></span>
+              Open to senior analytics / product programs
+            </p>
+            <h1 class="mt-4 text-4xl sm:text-5xl font-bold leading-tight">
+              Analytics & Product leader bridging
+              <span class="text-slate-900">data</span>,
+              <span class="text-slate-900">systems</span>, and
+              <span class="text-slate-900">outcomes</span>.
+            </h1>
+            <p class="mt-4 text-lg text-slate-700 max-w-2xl">
+              I build measurement frameworks, dashboards, and scalable data solutions across Revenue Ops, Growth Marketing, and Customer Experience —
+              partnering with Engineering, Product, and Ops to turn ambiguity into action.
+            </p>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href="#contact" class="inline-flex items-center justify-center rounded-2xl px-5 py-3 text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800 shadow-soft">
+                Contact me
+              </a>
+              <a href="#projects" class="inline-flex items-center justify-center rounded-2xl px-5 py-3 text-sm font-semibold bg-white ring-soft hover:bg-slate-50">
+                View projects
+              </a>
+              <a href="#impact" class="inline-flex items-center justify-center rounded-2xl px-5 py-3 text-sm font-semibold bg-white ring-soft hover:bg-slate-50">
+                See impact
+              </a>
+            </div>
+
+            <div class="mt-8 flex flex-wrap gap-2">
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/70 ring-soft">SQL</span>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/70 ring-soft">Python</span>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/70 ring-soft">Snowflake</span>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/70 ring-soft">Tableau</span>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/70 ring-soft">Experimentation</span>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/70 ring-soft">KPI Strategy</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="glass ring-soft rounded-3xl shadow-soft p-6">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <div class="text-sm font-semibold text-slate-900">Snapshot</div>
+                  <div class="text-sm text-slate-600">What I do best</div>
+                </div>
+                <div class="text-xs font-semibold text-slate-700 bg-white ring-soft rounded-full px-3 py-1">Bay Area</div>
+              </div>
+
+              <div class="mt-5 grid gap-3">
+                <div class="rounded-2xl bg-white/70 ring-soft p-4">
+                  <div class="text-xs font-semibold text-slate-600">Strength</div>
+                  <div class="mt-1 font-semibold">End-to-end analytics → operational change</div>
+                  <div class="mt-1 text-sm text-slate-700">From event logging and data models to executive dashboards and playbooks.</div>
+                </div>
+                <div class="rounded-2xl bg-white/70 ring-soft p-4">
+                  <div class="text-xs font-semibold text-slate-600">Focus areas</div>
+                  <ul class="mt-2 text-sm text-slate-700 list-disc pl-5 space-y-1">
+                    <li>Revenue & funnel measurement frameworks</li>
+                    <li>CX metrics (NPS/CSAT), forecasting & capacity planning</li>
+                    <li>Experimentation (A/B), segmentation & personalization ops</li>
+                  </ul>
+                </div>
+                <div class="rounded-2xl bg-white/70 ring-soft p-4">
+                  <div class="text-xs font-semibold text-slate-600">Typical outputs</div>
+                  <div class="mt-2 grid grid-cols-2 gap-2 text-sm">
+                    <span class="rounded-xl bg-white ring-soft px-3 py-2">KPI trees</span>
+                    <span class="rounded-xl bg-white ring-soft px-3 py-2">Tableau exec views</span>
+                    <span class="rounded-xl bg-white ring-soft px-3 py-2">ROI models</span>
+                    <span class="rounded-xl bg-white ring-soft px-3 py-2">BRDs/PRDs</span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="mt-5 text-xs text-slate-600">
+                Tip: Replace placeholder text with your real metrics, logos, and links. This page is intentionally lightweight and fast.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- About -->
+  <section id="about" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-5">
+        <h2 class="text-2xl sm:text-3xl font-bold">About</h2>
+        <p class="mt-3 text-slate-700">
+          I’ve spent 12+ years bridging operations, service platforms, and business teams to deliver enterprise-scale analytics solutions.
+          I’m strongest when the problem is messy: ambiguous goals, fragmented data, and multiple stakeholders.
+        </p>
+        <p class="mt-3 text-slate-700">
+          My style: define the KPI system, instrument the data, automate reporting, run experiments, and ship the playbook so it scales.
+        </p>
+      </div>
+      <div class="lg:col-span-7">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="rounded-3xl bg-white ring-soft shadow-soft p-6">
+            <div class="text-xs font-semibold text-slate-600">Current</div>
+            <div class="mt-1 font-semibold">Solutions Lead — Services Technology</div>
+            <div class="mt-2 text-sm text-slate-700">Digital solutions for CS operations (case deflection, TTR, health & safety, tooling, LLM adoption).</div>
+          </div>
+          <div class="rounded-3xl bg-white ring-soft shadow-soft p-6">
+            <div class="text-xs font-semibold text-slate-600">Previously</div>
+            <div class="mt-1 font-semibold">BI Manager — Growth Marketing</div>
+            <div class="mt-2 text-sm text-slate-700">Advanced analytics & experimentation; dashboards; financial models; $48M incremental pipeline insights.</div>
+          </div>
+          <div class="rounded-3xl bg-white ring-soft shadow-soft p-6 sm:col-span-2">
+            <div class="text-xs font-semibold text-slate-600">What teams get when I join</div>
+            <div class="mt-2 grid sm:grid-cols-3 gap-3 text-sm text-slate-700">
+              <div class="rounded-2xl bg-slate-50 ring-soft p-4">Clear KPI definitions and data contracts</div>
+              <div class="rounded-2xl bg-slate-50 ring-soft p-4">Reliable dashboards + alerting + self-serve</div>
+              <div class="rounded-2xl bg-slate-50 ring-soft p-4">Decision tools (forecasting, ROI, capacity models)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section id="impact" class="bg-white border-y border-slate-200">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex items-end justify-between gap-6 flex-wrap">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold">Impact</h2>
+          <p class="mt-2 text-slate-700">A few representative outcomes (swap with your verified numbers).</p>
+        </div>
+      </div>
+
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="rounded-3xl bg-slate-50 ring-soft p-6">
+          <div class="text-xs font-semibold text-slate-600">Revenue insight</div>
+          <div class="mt-2 text-3xl font-bold">$48M</div>
+          <div class="mt-1 text-sm text-slate-700">Incremental pipeline influenced (Public Sector).</div>
+        </div>
+        <div class="rounded-3xl bg-slate-50 ring-soft p-6">
+          <div class="text-xs font-semibold text-slate-600">Ops efficiency</div>
+          <div class="mt-2 text-3xl font-bold">10+%</div>
+          <div class="mt-1 text-sm text-slate-700">Resource utilization improvement via process + tooling.</div>
+        </div>
+        <div class="rounded-3xl bg-slate-50 ring-soft p-6">
+          <div class="text-xs font-semibold text-slate-600">Team leadership</div>
+          <div class="mt-2 text-3xl font-bold">10+</div>
+          <div class="mt-1 text-sm text-slate-700">Analysts/partners coached across XFN programs.</div>
+        </div>
+        <div class="rounded-3xl bg-slate-50 ring-soft p-6">
+          <div class="text-xs font-semibold text-slate-600">Decision speed</div>
+          <div class="mt-2 text-3xl font-bold">Faster</div>
+          <div class="mt-1 text-sm text-slate-700">Exec dashboards + automated reporting for weekly ops reviews.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+    <div class="flex items-end justify-between gap-6 flex-wrap">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold">Selected projects</h2>
+        <p class="mt-2 text-slate-700">Replace these with real write-ups, links, and screenshots.</p>
+      </div>
+      <div class="text-sm text-slate-600">Want these as case studies? I can format them.</div>
+    </div>
+
+    <div class="mt-8 grid lg:grid-cols-3 gap-4">
+      <article class="rounded-3xl bg-white ring-soft shadow-soft p-6">
+        <div class="text-xs font-semibold text-slate-600">Data product</div>
+        <h3 class="mt-2 font-semibold text-lg">Executive KPI Dashboard (Tableau)</h3>
+        <p class="mt-2 text-sm text-slate-700">Unified KPI definitions, governed metrics, and drilldowns for leadership reviews.</p>
+        <ul class="mt-4 text-sm text-slate-700 list-disc pl-5 space-y-1">
+          <li>Metric layer + data quality checks</li>
+          <li>Automated refresh + stakeholder training</li>
+        </ul>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-50 ring-soft">Tableau</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-50 ring-soft">SQL</span>
+        </div>
+      </article>
+
+      <article class="rounded-3xl bg-white ring-soft shadow-soft p-6">
+        <div class="text-xs font-semibold text-slate-600">Experimentation</div>
+        <h3 class="mt-2 font-semibold text-lg">A/B Testing Framework</h3>
+        <p class="mt-2 text-sm text-slate-700">Standardized experiment design, power checks, and outcome reporting.</p>
+        <ul class="mt-4 text-sm text-slate-700 list-disc pl-5 space-y-1">
+          <li>Reusable analysis templates (Python/SQL)</li>
+          <li>Guardrail metrics + interpretation guide</li>
+        </ul>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-50 ring-soft">Python</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-50 ring-soft">Stats</span>
+        </div>
+      </article>
+
+      <article class="rounded-3xl bg-white ring-soft shadow-soft p-6">
+        <div class="text-xs font-semibold text-slate-600">Operations</div>
+        <h3 class="mt-2 font-semibold text-lg">Forecasting & Capacity Model</h3>
+        <p class="mt-2 text-sm text-slate-700">Volume forecasting, staffing scenarios, and SLA risk monitoring for support operations.</p>
+        <ul class="mt-4 text-sm text-slate-700 list-disc pl-5 space-y-1">
+          <li>Scenario planning in Excel/Sheets</li>
+          <li>Weekly ops cadence + alerting</li>
+        </ul>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-50 ring-soft">Excel</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-50 ring-soft">Forecasting</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-slate-50 border-y border-slate-200">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+      <h2 class="text-2xl sm:text-3xl font-bold">Skills & tools</h2>
+      <p class="mt-2 text-slate-700">Edit this to match the roles you’re targeting.</p>
+
+      <div class="mt-8 grid lg:grid-cols-3 gap-4">
+        <div class="rounded-3xl bg-white ring-soft shadow-soft p-6">
+          <div class="font-semibold">Analytics</div>
+          <ul class="mt-3 text-sm text-slate-700 space-y-2">
+            <li>Advanced SQL (large-scale transformations)</li>
+            <li>Python (analysis, automation)</li>
+            <li>Experimentation / causal thinking</li>
+            <li>Forecasting & scenario planning</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl bg-white ring-soft shadow-soft p-6">
+          <div class="font-semibold">Data platforms</div>
+          <ul class="mt-3 text-sm text-slate-700 space-y-2">
+            <li>Snowflake / data warehouse patterns</li>
+            <li>ETL basics, data validation, QA</li>
+            <li>Event logging and metric contracts</li>
+            <li>BI layer governance</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl bg-white ring-soft shadow-soft p-6">
+          <div class="font-semibold">BI & business</div>
+          <ul class="mt-3 text-sm text-slate-700 space-y-2">
+            <li>Tableau / Looker / Power BI</li>
+            <li>Executive storytelling & stakeholder mgmt</li>
+            <li>ROI models and performance ownership</li>
+            <li>Cross-functional program leadership</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-5">
+        <h2 class="text-2xl sm:text-3xl font-bold">Contact</h2>
+        <p class="mt-2 text-slate-700">
+          Want to discuss analytics leadership, product strategy, or a data problem you can’t quite untangle?
+          Send a note.
+        </p>
+
+        <div class="mt-6 grid gap-3 text-sm">
+          <a id="emailLink" class="inline-flex items-center gap-2 rounded-2xl bg-white ring-soft px-4 py-3 hover:bg-slate-50" href="mailto:your.email@example.com">
+            <span class="font-semibold">Email</span>
+            <span class="text-slate-600">your.email@example.com</span>
+          </a>
+          <a id="linkedinLink" class="inline-flex items-center gap-2 rounded-2xl bg-white ring-soft px-4 py-3 hover:bg-slate-50" href="#" target="_blank" rel="noreferrer">
+            <span class="font-semibold">LinkedIn</span>
+            <span class="text-slate-600">Add your profile link</span>
+          </a>
+          <a id="githubLink" class="inline-flex items-center gap-2 rounded-2xl bg-white ring-soft px-4 py-3 hover:bg-slate-50" href="#" target="_blank" rel="noreferrer">
+            <span class="font-semibold">GitHub</span>
+            <span class="text-slate-600">Optional</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <div class="rounded-3xl bg-white ring-soft shadow-soft p-6">
+          <form id="contactForm" class="grid sm:grid-cols-2 gap-4">
+            <div class="sm:col-span-1">
+              <label class="text-sm font-semibold" for="name">Name</label>
+              <input id="name" name="name" type="text" required class="mt-2 w-full rounded-2xl bg-slate-50 ring-soft px-4 py-3 outline-none focus:bg-white" placeholder="Your name" />
+            </div>
+            <div class="sm:col-span-1">
+              <label class="text-sm font-semibold" for="email">Email</label>
+              <input id="email" name="email" type="email" required class="mt-2 w-full rounded-2xl bg-slate-50 ring-soft px-4 py-3 outline-none focus:bg-white" placeholder="you@company.com" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="text-sm font-semibold" for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required class="mt-2 w-full rounded-2xl bg-slate-50 ring-soft px-4 py-3 outline-none focus:bg-white" placeholder="What are you working on? What outcome do you want?"></textarea>
+            </div>
+            <div class="sm:col-span-2 flex items-center justify-between gap-3 flex-wrap">
+              <button type="submit" class="inline-flex items-center justify-center rounded-2xl px-5 py-3 text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800">
+                Send
+              </button>
+              <p id="formNote" class="text-xs text-slate-600">
+                This form opens your email client (no backend). If you want a real form, I can add a free Formspree/Netlify setup.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-8 flex items-center justify-between gap-4 flex-wrap">
+      <div class="text-sm text-slate-600">© <span id="year"></span> Pramod Sahoo</div>
+      <div class="text-sm text-slate-600">Built with HTML + Tailwind • Fast • Accessible</div>
+    </div>
+  </footer>
+
+  <script>
+    // --- Simple UI interactions ---
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    }
+
+    // Smooth scroll for in-page links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const href = a.getAttribute('href');
+        if (!href || href === '#') return;
+        const el = document.querySelector(href);
+        if (!el) return;
+        e.preventDefault();
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        // close mobile menu
+        if (mobileMenu && !mobileMenu.classList.contains('hidden')) mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Contact form: opens mail client with pre-filled subject/body
+    const form = document.getElementById('contactForm');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name')?.value?.trim() || '';
+      const email = document.getElementById('email')?.value?.trim() || '';
+      const message = document.getElementById('message')?.value?.trim() || '';
+
+      const to = 'your.email@example.com'; // TODO: replace
+      const subject = encodeURIComponent(`Portfolio inquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+      window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+    });
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // --- Quick personalization TODOs ---
+    // 1) Replace your.email@example.com
+    // 2) Set LinkedIn/GitHub links
+    // 3) Point "Download Resume" to a hosted PDF (e.g., /resume.pdf)
+  </script>
+</body>
+</html>
